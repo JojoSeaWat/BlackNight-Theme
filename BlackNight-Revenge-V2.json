@@ -1,159 +1,159 @@
-{
-  "name": "BlackNight",
-  "description": "A black night.",
-  "authors": [
-    {
-      "name": "mortyick",
-      "id": "705853948052897813"
+/**
+ * @name midnight (auto) - endcord
+ * @description Converted from refact0r's midnight-auto Vencord theme for Endcord.
+ * @author refact0r
+ * @version 2.1.1
+*/
+
+@import url('https://refact0r.github.io/midnight-discord/build/midnight.css');
+
+body {
+    --font: 'figtree';
+    --code-font: '';
+    font-weight: 400;
+
+    --gap: 12px;
+    --divider-thickness: 4px;
+    --border-thickness: 1px;
+
+    --animations: on;
+    --list-item-transition: 0.2s ease;
+    --dms-icon-svg-transition: 0.4s ease;
+    --border-hover-transition: 0.2s ease;
+
+    --top-bar-height: var(--gap);
+    --top-bar-button-position: titlebar;
+    --top-bar-title-position: off;
+    --subtle-top-bar-title: off;
+
+    --custom-window-controls: on;
+    --window-control-size: 14px;
+
+    --custom-dms-icon: custom;
+    --dms-icon-svg-url: url('https://refact0r.github.io/midnight-discord/assets/Font_Awesome_5_solid_moon.svg');
+    --dms-icon-svg-size: 90%;
+    --dms-icon-color-before: var(--icon-subtle);
+    --dms-icon-color-after: var(--white);
+    --custom-dms-background: off;
+    --dms-background-image-url: url('');
+    --dms-background-image-size: cover;
+    --dms-background-color: linear-gradient(70deg, var(--blue-2), var(--purple-2), var(--red-2));
+
+    --background-image: off;
+    --background-image-url: url('');
+
+    --transparency-tweaks: off;
+    --remove-bg-layer: off;
+    --panel-blur: off;
+    --blur-amount: 12px;
+    --bg-floating: var(--bg-3);
+
+    --custom-chatbar: off;
+    --chatbar-height: 47px;
+    --small-user-panel: on;
+}
+
+:root {
+    color-scheme: dark;
+    --colors: on;
+
+    --text-0: var(--bg-4);
+    --text-1: hsl(220, 45%, 95%);
+    --text-2: hsl(220, 25%, 70%);
+    --text-3: hsl(220, 20%, 60%);
+    --text-4: hsl(220, 15%, 40%);
+    --text-5: hsl(220, 15%, 25%);
+
+    --bg-1: hsla(220, 15%, 20%, 1);
+    --bg-2: hsla(220, 15%, 16%, 1);
+    --bg-3: hsla(220, 15%, 13%, 1);
+    --bg-4: hsla(220, 15%, 10%, 1);
+    --hover: hsla(221, 19%, 40%, 0.1);
+    --active: hsla(220, 19%, 40%, 0.2);
+    --active-2: hsla(220, 19%, 40%, 0.3);
+    --message-hover: hsla(220, 0%, 0%, 0.1);
+
+    --accent-1: var(--blue-1);
+    --accent-2: var(--blue-2);
+    --accent-3: var(--blue-3);
+    --accent-4: var(--blue-4);
+    --accent-5: var(--blue-5);
+    --accent-new: var(--accent-2);
+    --mention: linear-gradient(to right, color-mix(in hsl, var(--accent-2), transparent 90%) 40%, transparent);
+    --mention-hover: linear-gradient(to right, color-mix(in hsl, var(--accent-2), transparent 95%) 40%, transparent);
+    --reply: linear-gradient(to right, color-mix(in hsl, var(--text-3), transparent 90%) 40%, transparent);
+    --reply-hover: linear-gradient(to right, color-mix(in hsl, var(--text-3), transparent 95%) 40%, transparent);
+
+    --online: var(--green-2);
+    --dnd: var(--red-2);
+    --idle: var(--yellow-2);
+    --streaming: var(--purple-2);
+    --offline: var(--text-4);
+
+    --border-light: var(--hover);
+    --border: var(--active);
+    --border-hover: var(--active);
+    --button-border: hsl(220, 0%, 100%, 0.1);
+
+    --red-1: oklch(75% 0.12 0);
+    --red-2: oklch(70% 0.12 0);
+    --red-3: oklch(65% 0.12 0);
+    --red-4: oklch(60% 0.12 0);
+    --red-5: oklch(55% 0.12 0);
+
+    --green-1: oklch(75% 0.11 170);
+    --green-2: oklch(70% 0.11 170);
+    --green-3: oklch(65% 0.11 170);
+    --green-4: oklch(60% 0.11 170);
+    --green-5: oklch(55% 0.11 160);
+
+    --blue-1: oklch(75% 0.1 215);
+    --blue-2: oklch(70% 0.1 215);
+    --blue-3: oklch(65% 0.1 215);
+    --blue-4: oklch(60% 0.1 215);
+    --blue-5: oklch(55% 0.1 215);
+
+    --yellow-1: oklch(80% 0.11 90);
+    --yellow-2: oklch(75% 0.11 90);
+    --yellow-3: oklch(70% 0.11 90);
+    --yellow-4: oklch(65% 0.11 90);
+    --yellow-5: oklch(60% 0.11 90);
+
+    --purple-1: oklch(75% 0.11 310);
+    --purple-2: oklch(70% 0.11 310);
+    --purple-3: oklch(65% 0.11 310);
+    --purple-4: oklch(60% 0.11 310);
+    --purple-5: oklch(55% 0.11 310);
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+        color-scheme: light;
+        --text-0: var(--text-1);
+        --text-1: hsl(220, 15%, 5%);
+        --text-2: hsl(220, 15%, 10%);
+        --text-3: hsl(220, 15%, 20%);
+        --text-4: hsl(220, 15%, 40%);
+        --text-5: hsl(220, 20%, 60%);
+
+        --bg-1: hsla(220, 30%, 81%, 1);
+        --bg-2: hsla(220, 30%, 84%, 1);
+        --bg-3: hsla(220, 30%, 87%, 1);
+        --bg-4: hsla(220, 30%, 90%, 1);
+        --hover: hsla(220, 30%, 50%, 0.1);
+        --active: hsla(220, 30%, 50%, 0.2);
+        --active-2: hsla(220, 30%, 50%, 0.3);
+        --message-hover: var(--hover);
+
+        --accent-1: var(--blue-3);
+        --accent-new: var(--accent-3);
+        --mention: linear-gradient(to right, color-mix(in hsl, var(--accent-2), transparent 80%) 40%, transparent);
+        --mention-hover: linear-gradient(to right, color-mix(in hsl, var(--accent-2), transparent 90%) 40%, transparent);
+
+        --online: var(--green-3);
+        --dnd: var(--red-3);
+        --idle: var(--yellow-3);
+        --streaming: var(--purple-3);
+        --offline: var(--text-5);
     }
-  ],
-  "semanticColors": {
-    "HEADER_PRIMARY": [
-      "#ffffff",
-      "#23232d"
-    ],
-    "HEADER_SECONDARY": [
-      "#ffffff",
-      "#3d4858"
-    ],
-    "TEXT_NORMAL": [
-      "#FBFBFB",
-      "#2e3338"
-    ],
-    "TEXT_MUTED": [
-      "#ffffff",
-      "#747f8d"
-    ],
-    "INTERACTIVE_NORMAL": [
-      "#ffffff",
-      "#3d4858"
-    ],
-    "INTERACTIVE_HOVER": [
-      "#dcddde",
-      "#2e3338"
-    ],
-    "INTERACTIVE_ACTIVE": [
-      "#d6d6d6",
-      "#1e1e38"
-    ],
-    "INTERACTIVE_MUTED": [
-      "#9a9a9a",
-      "#c7ccd1"
-    ],
-    "BACKGROUND_PRIMARY": [
-      "#1b1b1b",
-      "#ffffff"
-    ],
-    "BACKGROUND_SECONDARY": [
-      "#1b1b1b",
-      "#f2f3f5"
-    ],
-    "BACKGROUND_SECONDARY_ALT": [
-      "#1b1b1b",
-      "#ebedef"
-    ],
-    "BACKGROUND_TERTIARY": [
-      "#0c0c0c",
-      "#e3e5e8"
-    ],
-    "BACKGROUND_ACCENT": [
-      "#d6d6d6",
-      "#747f8d"
-    ],
-    "BACKGROUND_FLOATING": [
-      "#141414",
-      "#FFFFFF"
-    ],
-    "BACKGROUND_MOBILE_PRIMARY": [
-      "#141414",
-      "#f8f9f9"
-    ],
-    "BACKGROUND_MOBILE_SECONDARY": [
-      "#1b1b1b",
-      "#ffffff"
-    ],
-    "BACKGROUND_NESTED_FLOATING": [
-      "#1b1b1b",
-      "#ffffff"
-    ],
-    "BACKGROUND_MESSAGE_HOVER": [
-      "rgba(255, 255, 255, 0.02)",
-      "#FFFFFF"
-    ],
-    "BACKGROUND_MODIFIER_HOVER": [
-      "rgba(255, 255, 255, 0.02)",
-      "hsla(214, 9.9%, 50.4%, 0.08)"
-    ],
-    "BACKGROUND_MODIFIER_ACTIVE": [
-      "rgba(255, 255, 255, 0.03)",
-      "hsla(214, 9.9%, 50.4%, 0.16)"
-    ],
-    "BACKGROUND_MODIFIER_SELECTED": [
-      "rgba(255, 255, 255, 0.04)",
-      "hsla(214, 9.9%, 50.4%, 0.24)"
-    ],
-    "BACKGROUND_MODIFIER_ACCENT": [
-      "transparent",
-      "hsla(240, 7.7%, 2.5%, 0.08)"
-    ],
-    "SCROLLBAR_THIN_THUMB": [
-      "#2a1858",
-      "hsla(217, 7.6%, 33.5%, 0.3)"
-    ],
-    "SCROLLBAR_THIN_TRACK": [
-      "transparent",
-      "hsla(0, 0%, 0%, 0)"
-    ],
-    "SCROLLBAR_AUTO_THUMB": [
-      "#2a1858",
-      "#cccccc"
-    ],
-    "SCROLLBAR_AUTO_TRACK": [
-      "rgba(0, 0, 0, 0.1)",
-      "#f2f2f2"
-    ],
-    "CHANNELTEXTAREA_BACKGROUND": [
-      "#111111",
-      "#ebedef"
-    ],
-    "CHANNELS_DEFAULT": [
-      "#b6b6b6",
-      "#0d182b"
-    ],
-    "TEXT_LINK": [
-      "#d6d6d6",
-      "#000000"
-    ],
-    "KEYBOARD": [
-      "#161616",
-      "#0c0c0c"
-    ],
-    "CHAT_BACKGROUND": [
-      "#1b1b1b",
-      "#ffffff"
-    ]
-  },
-  "rawColors": {
-    "PRIMARY_500": "#747474",
-    "PRIMARY_100": "#FFFFFF",
-    "PRIMARY_200": "#FFFFFF",
-    "PRIMARY_300": "#ffffff",
-    "PRIMARY_360": "#fcfdfc",
-    "PRIMARY_400": "#bebee3",
-    "PRIMARY_600": "#0c0c0c",
-    "PRIMARY_630": "#343843",
-    "PRIMARY_700": "#0c0c0c",
-    "PRIMARY_800": "#0c0c0c",
-    "BRAND_500": "#242424",
-    "STATUS_RED": "#c18ea4",
-    "STATUS_GREEN_600": "#87a2de",
-    "STATUS_YELLOW": "#c18ea4",
-    "CHAT_GREY": "#0c0c0c"
-  },
-  "background": {
-    "blur": 0.4,
-    "url": "https://files.catbox.moe/rxq42s.jpeg",
-    "alpha": 1.0
-  },
-  "spec": 2
 }
