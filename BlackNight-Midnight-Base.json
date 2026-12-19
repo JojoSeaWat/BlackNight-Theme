@@ -1,0 +1,362 @@
+{
+  "name": "BlackNight (Midnight Base)",
+  "description": "BlackNight colors and background, using the working Midnight Vencord V2 theme structure.",
+  "version": "1",
+  "authors": [
+    {
+      "name": "mortyick",
+      "id": "705853948052897813"
+    },
+    {
+      "name": "kmmiio99o.dev",
+      "id": "879393496627306587"
+    }
+  ],
+  "semanticColors": {
+    "ANDROID_RIPPLE": [
+      "#5e505c"
+    ],
+    "CHAT_BACKGROUND": [
+      "#1b1b1b"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#d6d6d6"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#141414"
+    ],
+    "BACKGROUND_MENTIONED": [
+      "#d6d6d633"
+    ],
+    "BACKGROUND_MENTIONED_HOVER": [
+      "#d6d6d64d"
+    ],
+    "SCROLLBAR_THIN_THUMB": [
+      "#2a1858"
+    ],
+    "SCROLLBAR_THIN_TRACK": [
+      "transparent"
+    ],
+    "SCROLLBAR_AUTO_THUMB": [
+      "#2a1858"
+    ],
+    "SCROLLBAR_AUTO_TRACK": [
+      "rgba(0, 0, 0, 0.1)"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#111111"
+    ],
+    "REDESIGN_ACTIVITY_CARD_BACKGROUND": [
+      "#141414"
+    ],
+    "REDESIGN_ACTIVITY_CARD_BACKGROUND_PRESSED": [
+      "#1b1b1b"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#b6b6b6"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "rgba(255, 255, 255, 0.02)"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#1b1b1b"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#141414"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#1b1b1b"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "rgba(255, 255, 255, 0.02)"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "rgba(255, 255, 255, 0.03)"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "rgba(255, 255, 255, 0.02)"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "rgba(255, 255, 255, 0.04)"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#1b1b1b"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#1b1b1b"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#1b1b1b"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#0c0c0c"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#1b1b1b"
+    ],
+    "BG_BACKDROP": [
+      "#000000b2"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#1b1b1b"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#141414"
+    ],
+    "HOME_BACKGROUND": [
+      "#141414"
+    ],
+    "BORDER_FAINT": [
+      "rgba(255, 255, 255, 0.06)"
+    ],
+    "BORDER_STRONG": [
+      "rgba(255, 255, 255, 0.12)"
+    ],
+    "BORDER_SUBTLE": [
+      "rgba(255, 255, 255, 0.10)"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#141414"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#1b1b1b"
+    ],
+    "CHANNEL_ICON": [
+      "#b6b6b6"
+    ],
+    "EMBED_BACKGROUND": [
+      "#141414"
+    ],
+    "HEADER_PRIMARY": [
+      "#ffffff"
+    ],
+    "HEADER_SECONDARY": [
+      "#ffffff"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#d6d6d6"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#dcddde"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#9a9a9a"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#ffffff"
+    ],
+    "MENTION_BACKGROUND": [
+      "rgba(214, 214, 214, 0.12)"
+    ],
+    "MENTION_FOREGROUND": [
+      "#d6d6d6"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_ALT_BACKGROUND": [
+      "#141414"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_BACKGROUND": [
+      "#141414"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_BORDER": [
+      "rgba(255, 255, 255, 0.10)"
+    ],
+    "REDESIGN_BUTTON_DANGER_BACKGROUND": [
+      "#c18ea4"
+    ],
+    "REDESIGN_CHANNEL_CATEGORY_NAME_TEXT": [
+      "#b6b6b6"
+    ],
+    "REDESIGN_CHANNEL_NAME_TEXT": [
+      "#ffffff"
+    ],
+    "REDESIGN_CHAT_INPUT_BACKGROUND": [
+      "#111111"
+    ],
+    "SPOILER_HIDDEN_BACKGROUND": [
+      "#141414"
+    ],
+    "STATUS_DANGER": [
+      "#c18ea4"
+    ],
+    "STATUS_DANGER_BACKGROUND": [
+      "#c18ea4"
+    ],
+    "STATUS_DANGER_TEXT": [
+      "#1b1b1b"
+    ],
+    "POLLS_NORMAL_FILL_HOVER": [
+      "#141414"
+    ],
+    "POLLS_NORMAL_IMAGE_BACKGROUND": [
+      "#141414"
+    ],
+    "POLLS_VICTOR_FILL": [
+      "#87a2de80"
+    ],
+    "TEXT_LINK": [
+      "#d6d6d6"
+    ],
+    "TEXT_MUTED": [
+      "#ffffff"
+    ],
+    "TEXT_NORMAL": [
+      "#FBFBFB"
+    ],
+    "TEXT_PRIMARY": [
+      "#ffffff"
+    ],
+    "TEXT_SECONDARY": [
+      "#ffffff"
+    ],
+    "KEYBOARD": [
+      "#3c3836"
+    ],
+    "BACKGROUND_MODIFIER_ACCEPT": [
+      "#87a2de33"
+    ],
+    "BACKGROUND_MODIFIER_ACCEPT_HOVER": [
+      "#87a2de4d"
+    ],
+    "AUTOMOD_QUEUED_FOR_REVIEW_BACKGROUND": [
+      "#c18ea433"
+    ],
+    "AUTOMOD_QUEUED_FOR_REVIEW_BACKGROUND_HOVER": [
+      "#c18ea44d"
+    ]
+  },
+  "rawColors": {
+    "BLUE_260": "#87a2de",
+    "BLUE_300": "#87a2de",
+    "BLUE_330": "#87a2de",
+    "BLUE_345": "#87a2de",
+    "BLUE_360": "#87a2de",
+    "BLUE_400": "#87a2de",
+    "BLUE_430": "#87a2de",
+    "BLUE_460": "#87a2de",
+    "BLUE_500": "#87a2de",
+    "BLUE_530": "#87a2de",
+    "BLUE_560": "#87a2de",
+    "BLUE_600": "#87a2de",
+    "BLUE_630": "#87a2de",
+    "BLUE_660": "#87a2de",
+    "BLUE_700": "#87a2de",
+    "BLACK_500": "#000000b2",
+    "BRAND_200": "#242424",
+    "BRAND_260": "#242424",
+    "BRAND_300": "#242424",
+    "BRAND_330": "#242424",
+    "BRAND_345": "#242424",
+    "BRAND_360": "#242424",
+    "BRAND_400": "#242424",
+    "BRAND_430": "#242424",
+    "BRAND_460": "#242424",
+    "BRAND_500": "#242424",
+    "BRAND_530": "#242424",
+    "BRAND_560": "#242424",
+    "BRAND_600": "#242424",
+    "BRAND_630": "#242424",
+    "BRAND_660": "#242424",
+    "BRAND_700": "#242424",
+    "BRAND_730": "#ffffff",
+    "PRIMARY_100": "#ffffff",
+    "PRIMARY_200": "#ffffff",
+    "PRIMARY_300": "#ffffff",
+    "PRIMARY_330": "#ffffff",
+    "PRIMARY_360": "#fcfdfc",
+    "PRIMARY_400": "#bebee3",
+    "PRIMARY_460": "#343843",
+    "PRIMARY_500": "#747474",
+    "PRIMARY_530": "#747474",
+    "PRIMARY_600": "#0c0c0c",
+    "PRIMARY_630": "#343843",
+    "PRIMARY_645": "#0c0c0c",
+    "PRIMARY_660": "#343843",
+    "PRIMARY_700": "#0c0c0c",
+    "PRIMARY_730": "#b6b6b6",
+    "PRIMARY_800": "#0c0c0c",
+    "GREEN_260": "#87a2de",
+    "GREEN_300": "#87a2de",
+    "GREEN_330": "#87a2de",
+    "GREEN_345": "#87a2de",
+    "GREEN_360": "#87a2de",
+    "GREEN_400": "#87a2de",
+    "GREEN_430": "#87a2de",
+    "GREEN_460": "#87a2de",
+    "GREEN_500": "#87a2de",
+    "GREEN_530": "#87a2de",
+    "GREEN_560": "#87a2de",
+    "GREEN_600": "#87a2de",
+    "GREEN_630": "#87a2de",
+    "GREEN_660": "#87a2de",
+    "GREEN_700": "#87a2de",
+    "RED_260": "#c18ea4",
+    "RED_300": "#c18ea4",
+    "RED_330": "#c18ea4",
+    "RED_345": "#c18ea4",
+    "RED_360": "#c18ea4",
+    "RED_400": "#c18ea4",
+    "RED_430": "#c18ea4",
+    "RED_460": "#c18ea4",
+    "RED_500": "#c18ea4",
+    "RED_530": "#c18ea4",
+    "RED_560": "#c18ea4",
+    "RED_600": "#c18ea4",
+    "RED_630": "#c18ea4",
+    "RED_660": "#c18ea4",
+    "RED_700": "#c18ea4",
+    "ROLE_DEFAULT": "#b6b6b6",
+    "ORANGE_260": "#c18ea4",
+    "ORANGE_300": "#c18ea4",
+    "ORANGE_330": "#c18ea4",
+    "ORANGE_345": "#c18ea4",
+    "ORANGE_360": "#c18ea4",
+    "ORANGE_400": "#c18ea4",
+    "ORANGE_430": "#c18ea4",
+    "ORANGE_460": "#c18ea4",
+    "ORANGE_500": "#c18ea4",
+    "ORANGE_530": "#c18ea4",
+    "ORANGE_560": "#c18ea4",
+    "ORANGE_600": "#c18ea4",
+    "ORANGE_630": "#c18ea4",
+    "ORANGE_660": "#c18ea4",
+    "ORANGE_700": "#c18ea4",
+    "YELLOW_260": "#c18ea4",
+    "YELLOW_300": "#c18ea4",
+    "YELLOW_330": "#c18ea4",
+    "YELLOW_345": "#c18ea4",
+    "YELLOW_360": "#c18ea4",
+    "YELLOW_400": "#c18ea4",
+    "YELLOW_430": "#c18ea4",
+    "YELLOW_460": "#c18ea4",
+    "YELLOW_500": "#c18ea4",
+    "YELLOW_530": "#c18ea4",
+    "YELLOW_560": "#c18ea4",
+    "YELLOW_600": "#c18ea4",
+    "YELLOW_630": "#c18ea4",
+    "YELLOW_660": "#c18ea4",
+    "YELLOW_700": "#c18ea4",
+    "WHITE_500": "#ffffff",
+    "WHITE_630": "#b6b6b6",
+    "CHAT_GREY": "#0c0c0c"
+  },
+  "plus": {
+    "version": "0",
+    "iconPack": "rosiecord-plumpy",
+    "mentionLineColor": "#E692C4",
+    "customOverlays": true,
+    "icons": {
+      "trash": "#eb6f92",
+      "TrashIcon": "#eb6f92",
+      "TriangleExclamationPointIcon": "#eb6f92",
+      "toast_copy_link": "#ffccf4",
+      "toast_copy_message": "#feffff",
+      "toast_image_saved": "#feffff"
+    }
+  },
+  "background": {
+    "blur": 0.4,
+    "url": "https://files.catbox.moe/rxq42s.jpeg",
+    "alpha": 1.0
+  },
+  "spec": 2
+}
